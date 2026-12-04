@@ -638,3 +638,26 @@ h1,h2,h3,h4,h5,h6,p,label,.btn,a{
 	
 }
 
+
+
+/* Store badges and Android coming-soon (added 2026-12-04) */
+.store-badges{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px;}
+.store-badges a{display:block;line-height:0;}
+.store-badges img{display:block;height:74px;width:auto;}
+.play-soon{display:inline-flex;flex-direction:column;justify-content:center;box-sizing:border-box;height:74px;min-width:220px;padding:0 22px;border:2px dashed #9a9a9a;border-radius:14px;color:#555;font-size:26px;font-weight:600;line-height:1.1;text-align:left;cursor:default;}
+.play-soon small{font-size:14px;font-weight:400;text-transform:uppercase;letter-spacing:.06em;}
+.play-soon-dark{border-color:#8a8a8a;color:#e6e6e6;}
+#android .play-soon{margin-bottom:24px;}
+.platforms-line{color:rgba(0,0,0,.6);}
+.platform-tag{font-size:13px;color:#777;margin-top:-6px;}
+.d-bloc .platform-tag{color:#bbb;}
+.android-list li,.footer-soon,.play-soon{font-family:"Roboto";}
+.android-list{padding-left:20px;margin-bottom:16px;}
+.android-list li{margin-bottom:8px;}
+.small-note{font-size:14px;opacity:.75;}
+.android-shots{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;}
+.android-shots img{width:220px;height:auto;border-radius:16px;}
+.platform-note{background:#f4f5f7;border-radius:12px;padding:24px 28px;margin-top:30px;}
+.platform-note h4{margin-bottom:12px;}
+.footer-soon{opacity:.6;}
+@media (max-width:767px){.android-shots img{width:44%;}.store-badges{gap:12px;}}

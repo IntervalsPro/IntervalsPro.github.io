@@ -383,3 +383,9 @@ details.faq .answer p:last-child { margin-bottom: 0; }
 
 /* Watch screens: inset the screenshot inside a black display area so nothing touches the rounded corners */
 .watch img { padding: 9% 10%; background: #000; box-sizing: border-box; }
+
+/* Hero device composite (tilted iPhone + Apple Watch). Thin light edge so the black devices read on the dark page. */
+.hero-device {
+  position: relative; z-index: 2; width: min(500px, 92%);
+  filter: drop-shadow(0 0 1px rgba(255,255,255,0.45)) drop-shadow(0 40px 60px rgba(0,0,0,0.7));
+}

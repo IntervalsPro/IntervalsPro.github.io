@@ -1,0 +1,27 @@
+# Intervals Pro
+
+> Intervals Pro is an interval timer app for iPhone and Apple Watch, made by Intervals LLC (Ohio, USA). An Android and Wear OS version is coming soon to Google Play. It is built for HIIT, Tabata, interval running and run/walk, circuit training, strength, core and planks, boxing rounds, yoga and meditation.
+
+Key facts:
+
+- Build a standard interval timer in a few taps, or a custom timer where every interval has its own name, duration, alert and color. Intervals can be time-based or distance-based.
+- Templates: run/walk, 4x4, Tabata, 7-minute workout, plank and mindfulness, plus a 5K training program.
+- Spoken interval prompts (including the upcoming interval), alert sounds and haptic alerts. Runs in the background with the screen locked, and lowers music or podcast volume so prompts can be heard.
+- Standalone Apple Watch workouts: leave the phone at home and track heart rate, distance, pace, route and calories. A live view of the watch workout shows on iPhone.
+- Siri on iPhone and Apple Watch: "Start / Pause / Resume / Cancel workout with Intervals Pro".
+- Saves workouts to Apple Health on iPhone and to Health Connect on Android. Optional upload to Strava. Timers sync through iCloud on Apple devices. Share a timer with friends from the timer screen.
+- Privacy: no account required. Health data is processed on the device and is never sent to the developer. No ads.
+- Pricing: monthly or yearly membership with a one-week free trial (Family Sharing supported on iOS), or one-time Lifetime Access. Purchases are separate on Apple and Google platforms.
+- Android: requires Android 10 or later; the watch app requires Wear OS 3 or later. Standalone Wear OS workouts with heart rate and GPS, phone and watch remote control, Health Connect and Strava.
+
+## Pages
+
+- [Home and features](https://intervalspro.com/): what the app does on iPhone, Apple Watch, Android and Wear OS
+- [Help and FAQ](https://intervalspro.com/help.html): timers, watch workouts, health data, memberships, refunds
+- [Privacy Policy](https://intervalspro.com/privacy-policy.html): what data is handled and where it goes
+- [Terms of Use](https://intervalspro.com/terms-of-use.html): memberships, Lifetime Access, tips and Founders
+
+## Links
+
+- [Intervals Pro on the App Store](https://apps.apple.com/app/id957586938)
+- Support: support@intervalspro.com

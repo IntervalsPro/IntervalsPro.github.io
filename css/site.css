@@ -106,6 +106,8 @@ p { margin: 0 0 1em; }
 
 .store-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
 .store-row .app-store img { width: 180px; height: auto; }
+.store-row .google-play img, .android .google-play img { width: 201px; height: auto; display: block; }
+.android .google-play { display: inline-block; margin-top: 18px; }
 .play-soon {
   display: inline-flex; align-items: center; gap: 10px;
   height: 60px; padding: 0 20px 0 16px; border-radius: 13px;

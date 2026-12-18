@@ -1,6 +1,6 @@
 # Intervals Pro
 
-> Intervals Pro is an interval timer app for iPhone and Apple Watch, made by Intervals LLC (Ohio, USA). An Android and Wear OS version is coming soon to Google Play. It is built for HIIT, Tabata, interval running and run/walk, circuit training, strength, core and planks, boxing rounds, yoga and meditation.
+> Intervals Pro is an interval timer app for iPhone, Apple Watch, Android and Wear OS, made by Intervals LLC (Ohio, USA). It is also available for Android phones and Wear OS watches on Google Play. It is built for HIIT, Tabata, interval running and run/walk, circuit training, strength, core and planks, boxing rounds, yoga and meditation.
 
 Key facts:
 
@@ -24,4 +24,5 @@ Key facts:
 ## Links
 
 - [Intervals Pro on the App Store](https://apps.apple.com/app/id957586938)
+- [Intervals Pro on Google Play](https://play.google.com/store/apps/details?id=com.intervalspro)
 - Support: support@intervalspro.com
